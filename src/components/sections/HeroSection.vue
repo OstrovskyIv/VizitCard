@@ -14,7 +14,7 @@ defineProps<{ currentLang: Lang }>();
         <h1 class="text-3xl sm:text-6xl md:text-8xl lg:text-[110px] font-black tracking-tighter uppercase text-white leading-tight">
           <ShinyText :text="currentLang === 'ru' ? 'ИВАН ОСТРОВСКИЙ' : 'IVAN OSTROVSKY'" :speed="4" />
         </h1>
-        <p class="text-red-700 font-mono text-[10px] md:text-sm tracking-[1.2em] uppercase animate-pulse">Front-end developer</p>
+        <p class="text-red-500 font-mono text-[10px] sm:text-xs md:text-sm tracking-[0.6em] sm:tracking-[1.2em] uppercase animate-pulse">Front-end developer</p>
       </div>
     </Transition>
   </section>
