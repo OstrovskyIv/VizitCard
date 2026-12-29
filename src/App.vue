@@ -82,15 +82,16 @@ const lavaBlobs = Array.from({ length: 8 }).map((_, i) => ({
 }));
 
 const languages = [
-  { name: 'Vue.js', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg', stars: 3 },
-  { name: 'TypeScript', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg', stars: 2 },
-  { name: 'Tailwind', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg', stars: 3 },
-  { name: 'HTML5', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg', stars: 3 },
-  { name: 'CSS3', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg', stars: 3 },
-  { name: 'JavaScript', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg', stars: 2 },
-  { name: 'Java', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg', stars: 1 },
-  { name: 'Python', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg', stars: 1 },
-  { name: 'Go', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg', stars: 1 },
+  { name: 'Vue.js', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg' },
+  { name: 'Nuxt 3', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuxtjs/nuxtjs-original.svg' },
+  { name: 'TypeScript', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg' },
+  { name: 'JavaScript', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' },
+  { name: 'Pinia', img: 'https://api.iconify.design/logos/pinia.svg' },
+  { name: 'Tailwind', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg' },
+  { name: 'HTML5', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg' },
+  { name: 'CSS3', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg' },
+  { name: 'Git', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg' },
+  { name: 'Node.js', img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg' },
 ];
 </script>
 
@@ -177,12 +178,11 @@ const languages = [
     <section id="stack" class="min-h-screen w-full snap-start flex flex-col items-center justify-center p-6 md:p-12 bg-[#050505]/40 z-10 relative overflow-y-auto">
       <div class="flex flex-col gap-y-12 md:gap-y-16 w-full max-w-7xl px-4 py-20 text-center">
         <div class="flex flex-col gap-y-12">
-          <h2 class="text-2xl md:text-5xl font-black text-white opacity-10 tracking-[0.3em] uppercase">{{ content.stackHeader }}</h2>
+          <h2 class="text-2xl md:text-5xl font-black text-white/80 tracking-[0.3em] uppercase">{{ content.stackHeader }}</h2>
           <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 md:gap-6">
             <div v-for="skill in languages" :key="skill.name" class="group relative bg-zinc-900/50 border border-white/5 rounded-[24px] p-6 md:p-8 flex flex-col items-center gap-y-4 hover:bg-zinc-800 hover:border-red-600/50 transition-all duration-500 overflow-hidden">
-              <div class="absolute top-2 flex gap-0.5 opacity-0 group-hover:opacity-100 transition-opacity"><span v-for="s in skill.stars" :key="s" class="text-red-600 text-[10px]">★</span></div>
-              <img :src="skill.img" class="w-10 h-10 md:w-14 md:h-14 group-hover:scale-110 transition-all" :alt="skill.name">
-              <span class="text-[8px] md:text-[10px] font-bold tracking-widest text-white opacity-40 group-hover:opacity-100 uppercase">{{ skill.name }}</span>
+              <img :src="skill.img" class="w-10 h-10 md:w-14 md:h-14 group-hover:scale-110 transition-all object-contain" :alt="skill.name">
+              <span class="text-[10px] md:text-xs font-bold tracking-widest text-gray-400 group-hover:text-white transition-colors uppercase">{{ skill.name }}</span>
             </div>
           </div>
         </div>
