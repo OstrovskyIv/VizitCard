@@ -1,0 +1,12 @@
+# Зависимости и кэш сборки
+node_modules/
+dist/
+.vite/
+
+# Настройки редакторов
+.idea/
+.vscode/
+
+# Системные файлы macOS
+.DS_Store
+*.log
