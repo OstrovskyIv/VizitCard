@@ -15,7 +15,7 @@ export interface SkillItem {
 }
 
 export const socialLinks = {
-  linkedin: 'https://www.linkedin.com/in/ivan-ostrovsky-3216103b6/',
+  linkedin: 'https://www.linkedin.com/in/ivan-ostrovsky/',
   github: 'https://github.com/OstrovskyIv',
   telegram: 'https://t.me/Bambuk_lov',
 };
