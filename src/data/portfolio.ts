@@ -1,7 +1,18 @@
 export type Lang = 'ru' | 'en';
 
-export interface ProjectItem { title: string; desc: string; tags: string[]; link: string; }
-export interface SkillItem { name: string; img: string; }
+export interface ProjectItem {
+  title: string;
+  desc: string;
+  tags: string[];
+  link: string;
+  demo?: string;
+  demoLabel?: string;
+}
+
+export interface SkillItem {
+  name: string;
+  img: string;
+}
 
 export const socialLinks = {
   linkedin: 'https://www.linkedin.com/in/ivan-ostrovsky-3216103b6/',
@@ -24,35 +35,71 @@ export const skillsList: SkillItem[] = [
 
 export const translations = {
   ru: {
-    aboutHeader: "О МОЁМ ПУТИ", stackHeader: "ТЕХНОЛОГИИ", projectsHeader: "ПРОЕКТЫ",
-    bio: "Frontend-разработчик со специализацией на экосистеме Vue 3, Nuxt 3 и TypeScript. За плечами более года опыта в коммерческой разработке и фрилансе: от оптимизации существующих платформ до запуска проектов под ключ. Участвовал в командной разработке Telegram-бота для трейдинга, игровых порталов и e-commerce. Особое внимание уделяю продуманной логике, безопасности клиентской части, чистой компонентной архитектуре и идеальному адаптиву. Уверенно связываю интерфейс с бэкендом через REST API и WebSockets.",
-    nav: ["Главная", "Обо мне", "Навыки", "Проекты"], footer: "Адски хороший код — 2025",
+    aboutHeader: 'О МОЁМ ПУТИ',
+    stackHeader: 'ТЕХНОЛОГИИ',
+    projectsHeader: 'ПРОЕКТЫ',
+    bio: 'Frontend-разработчик со специализацией на экосистеме Vue 3, Nuxt 3 и TypeScript. За плечами более года опыта в коммерческой разработке и фрилансе: от оптимизации существующих платформ до запуска проектов под ключ. Участвовал в командной разработке Telegram-бота для трейдинга, игровых порталов и e-commerce. Особое внимание уделяю продуманной логике, безопасности клиентской части, чистой компонентной архитектуре и идеальному адаптиву. Уверенно связываю интерфейс с бэкендом через REST API и WebSockets.',
+    nav: ['Главная', 'Обо мне', 'Навыки', 'Проекты'],
+    footer: 'Адски хороший код — 2026',
     projects: [
-      { title: "Trading Mini App", desc: "Главный фронтенд-разработчик трейдинг бота. Сложные графики и real-time данные.", tags: ["Vue 3", "Trading", "WebSockets"], link: "https://github.com/GodSpeedsT/telegram-trading-mini-app" },
       {
-        title: "Last Zone: STALKER RP",
-        desc: "Атмосферный промо-сайт для ролевого проекта в сеттинге S.T.A.L.K.E.R. Реализована сложная верстка и продвинутые анимации.",
-        tags: ["S.T.A.L.K.E.R", "GSAP", "UI/UX"],
-        link: "https://github.com/OstrovskyIv/STALKER_ROLE_PLAY"
+        title: 'Trading Mini App',
+        desc: 'Командная разработка Telegram Mini App для трейдинга. Интерактивные свечные графики, аналитика рынка и геймификация.',
+        tags: ['Vue 3', 'ECharts', 'FSD', 'Telegram API'],
+        link: 'https://github.com/GodSpeedsT/telegram-trading-mini-app',
       },
-      { title: "Web Shopping Store", desc: "Интернет-магазин с корзиной и каталогом товаров.", tags: ["E-commerce", "Vue", "State"], link: "https://github.com/OstrovskyIv/web_shopping_store.git" },
-      { title: "Travel Map", desc: "Интерактивная карта путешествий для отслеживания маршрутов.", tags: ["Leaflet", "Maps", "TS"], link: "https://github.com/OstrovskyIv/TravelMap.git" }
-    ]
+      {
+        title: 'STEM Quest: Case #26',
+        desc: 'Коммерческий образовательный веб-квест с навигацией по QR-кодам, 5 станциями, системой улик и генератором QR для печати.',
+        tags: ['Vue 3', 'TypeScript', 'Pinia', 'QR Code'],
+        link: 'https://github.com/OstrovskyIv/STEM-quest-order',
+      },
+      {
+        title: 'Last Zone: STALKER RP',
+        desc: 'Атмосферный веб-портал и интерактивный КПК-справочник для игрового проекта на базе архитектуры FSD и Cloudflare API.',
+        tags: ['Vue 3', 'FSD', 'TypeScript', 'Tailwind'],
+        link: 'https://github.com/OstrovskyIv/STALKER_ROLE_PLAY',
+      },
+      {
+        title: 'TravelMap',
+        desc: 'Fullstack тревел-атлас и дневник путешествий с кастомным движком карты мира на D3.js, маршрутами и системой достижений.',
+        tags: ['Vue 3', 'D3.js', 'Pinia', 'Express'],
+        link: 'https://github.com/OstrovskyIv/TravelMap',
+      },
+    ] as ProjectItem[],
   },
   en: {
-    aboutHeader: "ABOUT MY PATH", stackHeader: "TECH STACK", projectsHeader: "FEATURED WORK",
-    bio: "Frontend Developer specializing in the Vue 3, Nuxt 3, and TypeScript ecosystem. Backed by 1+ year of experience in commercial development and freelance — from optimizing existing platforms to delivering turnkey web applications. Contributed to team development of a Telegram trading mini-app, gaming portals, and e-commerce systems. Focused on solid application logic, client-side security, clean component architecture, and responsive design. Seamlessly integrate interfaces with backends via REST APIs and WebSockets.",
-    nav: ["Home", "About", "Skills", "Projects"], footer: "Devilishly good code — 2025",
+    aboutHeader: 'ABOUT MY PATH',
+    stackHeader: 'TECH STACK',
+    projectsHeader: 'FEATURED WORK',
+    bio: 'Frontend Developer specializing in the Vue 3, Nuxt 3, and TypeScript ecosystem. Backed by 1+ year of experience in commercial development and freelance — from optimizing existing platforms to delivering turnkey web applications. Contributed to team development of a Telegram trading mini-app, gaming portals, and e-commerce systems. Focused on solid application logic, client-side security, clean component architecture, and responsive design. Seamlessly integrate interfaces with backends via REST APIs and WebSockets.',
+    nav: ['Home', 'About', 'Skills', 'Projects'],
+    footer: 'Devilishly good code — 2026',
     projects: [
-      { title: "Trading Mini App", desc: "Lead Frontend Developer for a trading bot. Complex charts and real-time data.", tags: ["Vue 3", "Trading", "WebSockets"], link: "https://github.com/GodSpeedsT/telegram-trading-mini-app" },
       {
-        title: "Last Zone: STALKER RP",
-        desc: "Atmospheric promotional website for a S.T.A.L.K.E.R. RolePlay project. Features complex layouts and advanced animations.",
-        tags: ["S.T.A.L.K.E.R", "GSAP", "UI/UX"],
-        link: "https://github.com/OstrovskyIv/STALKER_ROLE_PLAY"
+        title: 'Trading Mini App',
+        desc: 'Team development of a Telegram Mini App for trading. Interactive candlestick charts, market analytics, and gamification.',
+        tags: ['Vue 3', 'ECharts', 'FSD', 'Telegram API'],
+        link: 'https://github.com/GodSpeedsT/telegram-trading-mini-app',
       },
-      { title: "Web Shopping Store", desc: "Full-featured online store with a shopping cart and product catalog.", tags: ["E-commerce", "Vue", "State"], link: "https://github.com/OstrovskyIv/web_shopping_store.git" },
-      { title: "Travel Map", desc: "Interactive travel map for tracking routes and locations.", tags: ["Leaflet", "Maps", "TS"], link: "https://github.com/OstrovskyIv/TravelMap.git" }
-    ]
-  }
+      {
+        title: 'STEM Quest: Case #26',
+        desc: 'Commercial educational web quest with QR code navigation, 5 STEM stations, clue tracking, and a printable QR generator.',
+        tags: ['Vue 3', 'TypeScript', 'Pinia', 'QR Code'],
+        link: 'https://github.com/OstrovskyIv/STEM-quest-order',
+      },
+      {
+        title: 'Last Zone: STALKER RP',
+        desc: 'Atmospheric web portal and interactive PDA encyclopedia built with FSD architecture and Cloudflare Workers API.',
+        tags: ['Vue 3', 'FSD', 'TypeScript', 'Tailwind'],
+        link: 'https://github.com/OstrovskyIv/STALKER_ROLE_PLAY',
+      },
+      {
+        title: 'TravelMap',
+        desc: 'Full-stack interactive world atlas and travel diary powered by a custom D3.js map engine, route builder, and achievements.',
+        tags: ['Vue 3', 'D3.js', 'Pinia', 'Express'],
+        link: 'https://github.com/OstrovskyIv/TravelMap',
+      },
+    ] as ProjectItem[],
+  },
 };

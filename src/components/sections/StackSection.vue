@@ -8,7 +8,7 @@ defineProps<{ header: string; skills: SkillItem[] }>();
   <section id="stack" class="min-h-screen w-full snap-start flex flex-col items-center justify-center p-6 md:p-12 bg-[#050505]/40 z-10 relative overflow-y-auto">
     <div class="flex flex-col gap-y-12 md:gap-y-16 w-full max-w-7xl px-4 py-20 text-center">
       <div class="flex flex-col gap-y-12">
-        <h2 class="text-2xl md:text-5xl font-black text-white/80 tracking-[0.3em] uppercase">{{ header }}</h2>
+        <h2 class="text-3xl md:text-5xl lg:text-6xl font-black text-white/80 tracking-[0.25em] uppercase">{{ header }}</h2>
         <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 md:gap-6">
           <div
             v-for="skill in skills"

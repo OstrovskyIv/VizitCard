@@ -15,13 +15,15 @@
 <summary><b>[ US ] ENGLISH VERSION — TECHNICAL OVERVIEW</b></summary>
 <br>
 
+🔗 **Live Demo:** [Open VizitCard Portfolio](https://ostrovskyiv.github.io/VizitCard/)
+
 ### 🌟 Concept
 A high-end, interactive "VizitCard" portfolio built with **Vue 3** and **TypeScript**. Designed with a "Dark Premium" aesthetic, focusing on smooth performance and advanced UI effects.
 
 ### 🛠 Key Features
 *   **🌐 Bilingual Support:** Full localization in **English** and **Russian** with instant switching without page reloads.
 *   **📱 Smart Navigation (Mobile UX):**
-    *   The navigation bar **automatically hides** after 2 seconds of inactivity on mobile devices.
+    *   The navigation bar **automatically hides** after 5 seconds of inactivity on mobile devices and includes a collapsible contacts menu.
     *   It instantly reappears upon scrolling or screen interaction.
 *   **🎨 High-End Visuals:**
     *   **AuroraBackground:** A deep, animated WebGL background (powered by `ogl`).
@@ -34,7 +36,7 @@ A high-end, interactive "VizitCard" portfolio built with **Vue 3** and **TypeScr
 *   **Core:** Vue 3 (Composition API), TypeScript, Vite.
 *   **Styles:** Tailwind CSS.
 *   **Graphics:** WebGL (OGL), GSAP.
-*   **Architecture:** Modular Component-based structure.
+*   **Architecture:** Modular Component-based structure (`data/`, `layout/`, `sections/`, `ui/`).
 
 ### 📞 Contact Me
 *   **Telegram:** [@Bambuk_lov](https://t.me/Bambuk_lov)
@@ -48,13 +50,15 @@ A high-end, interactive "VizitCard" portfolio built with **Vue 3** and **TypeScr
 <summary><b>[ RU ] РУССКАЯ ВЕРСИЯ — ТЕХНИЧЕСКИЙ ОБЗОР</b></summary>
 <br>
 
+🔗 **Live Demo:** [Открыть сайт-визитку](https://ostrovskyiv.github.io/VizitCard/)
+
 ### 🌟 Концепция
 Интерактивное портфолио-визитка, созданное на **Vue 3** и **TypeScript**. Проект выполнен в премиальном темном стиле с акцентом на производительность и современные UI-эффекты.
 
 ### 🛠 Ключевые фишки
 *   **🌐 Мультиязычность:** Полная поддержка **русского** и **английского** языков с мгновенным переключением без перезагрузки.
 *   **📱 Умная навигация (Mobile UX):**
-    *   Панель управления **автоматически скрывается** через 2 секунды бездействия на мобильных устройствах.
+    *   Панель управления **автоматически скрывается** через 5 секунд бездействия на мобильных устройствах и включает выпадающее меню контактов.
     *   Консоль мгновенно возвращается при скролле или касании экрана.
 *   **🎨 Визуальные эффекты:**
     *   **AuroraBackground:** Глубокий анимированный WebGL-фон на базе библиотеки `ogl`.
@@ -67,7 +71,7 @@ A high-end, interactive "VizitCard" portfolio built with **Vue 3** and **TypeScr
 *   **Основа:** Vue 3 (Composition API), TypeScript, Vite.
 *   **Стили:** Tailwind CSS.
 *   **Графика:** WebGL (OGL), GSAP Анимации.
-*   **Архитектура:** Чистая компонентная архитектура.
+*   **Архитектура:** Чистая компонентная архитектура (`data/`, `layout/`, `sections/`, `ui/`).
 
 ### 📞 Контакты
 *   **Telegram:** [@Bambuk_lov](https://t.me/Bambuk_lov)
@@ -100,3 +104,4 @@ npm install
 
 # Run / Запустить
 npm run dev
+```
